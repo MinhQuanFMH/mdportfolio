@@ -32,57 +32,42 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Cột phải: Đồ họa y tế số tương tác SVG */}
+          {/* Cột phải: Khung thẻ ảnh chân dung sinh viên Y khoa & Y tế số */}
           <div className="hero-image-container">
             <div className="hero-image-decor"></div>
-            <div className="medical-graphic">
-              {/* Vector SVG Mô phỏng bảng điện tâm đồ thông minh */}
-              <svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
-                {/* Viền thiết bị y tế */}
-                <rect x="10" y="10" width="380" height="280" rx="20" fill="#0f172a" stroke="#1e293b" strokeWidth="4"/>
+            <div className="profile-card-wrapper">
+              <div className="profile-image-container">
+                <img 
+                  src="/vuminhdoanh.jpg" 
+                  alt="Vũ Minh Doanh - Sinh viên Y khoa" 
+                  className="profile-image"
+                />
+                <div className="profile-image-overlay"></div>
                 
-                {/* Lưới đồ thị (Grid Lines) */}
-                <g stroke="#1e293b" strokeWidth="1" strokeDasharray="3 3">
-                  <line x1="10" y1="50" x2="390" y2="50" />
-                  <line x1="10" y1="100" x2="390" y2="100" />
-                  <line x1="10" y1="150" x2="390" y2="150" />
-                  <line x1="10" y1="200" x2="390" y2="200" />
-                  <line x1="10" y1="250" x2="390" y2="250" />
-                  
-                  <line x1="70" y1="10" x2="70" y2="290" />
-                  <line x1="130" y1="10" x2="130" y2="290" />
-                  <line x1="190" y1="10" x2="190" y2="290" />
-                  <line x1="250" y1="10" x2="250" y2="290" />
-                  <line x1="310" y1="10" x2="310" y2="290" />
-                </g>
-
-                {/* Các chỉ số y tế số giả lập */}
-                <text x="35" y="45" fill="#10b981" fontSize="12" fontWeight="bold" fontFamily="monospace">BPM 72 (NORMAL)</text>
-                <circle cx="25" cy="40" r="4" fill="#10b981" />
-
-                <text x="270" y="45" fill="#0d9488" fontSize="12" fontWeight="bold" fontFamily="monospace">SYS/DIA: 120/80</text>
+                {/* Nhãn trạng thái hoạt động y tế số */}
+                <div className="status-badge floating-badge">
+                  <span className="status-dot"></span>
+                  <span>HealthTech Student</span>
+                </div>
                 
-                {/* Đường nhịp tim y tế (Heartbeat Animated Line) */}
-                <path d="M 10 150 L 80 150 L 100 120 L 110 180 L 120 150 L 170 150 L 185 100 L 195 210 L 205 150 L 245 150 L 255 130 L 265 170 L 275 150 L 390 150" 
-                      stroke="url(#pulseGrad)" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" className="heartbeat-line"/>
+                {/* Nhãn thông tin MSSV */}
+                <div className="mssv-badge floating-badge">
+                  <span>ID: 22100038</span>
+                </div>
 
-                {/* Định nghĩa dải màu Gradient chuyển động cho nhịp tim */}
-                <defs>
-                  <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stopColor="#0d9488" />
-                    <stop offset="50%" stopColor="#10b981" />
-                    <stop offset="100%" stopColor="#0d9488" />
-                  </linearGradient>
-                </defs>
-
-                {/* Biểu tượng chữ thập đỏ / xanh y tế góc */}
-                <g transform="translate(320, 210)">
-                  <rect x="15" y="0" width="10" height="30" rx="3" fill="#0d9488" />
-                  <rect x="5" y="10" width="30" height="10" rx="3" fill="#0d9488" />
-                </g>
-                
-                <text x="30" y="260" fill="#94a3b8" fontSize="11" fontFamily="sans-serif">Hệ thống Y tế AI hoạt động 100%</text>
-              </svg>
+                {/* Đường nhịp tim trang trí đè lên ảnh ở góc dưới */}
+                <div className="profile-heartbeat-decor">
+                  <svg viewBox="0 0 200 40" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ width: '100%', height: '100%' }}>
+                    <path d="M0 20 H50 L60 10 L70 30 L80 20 H100 L110 5 L120 35 L130 20 H200" stroke="var(--secondary-color)" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </div>
+              </div>
+              
+              {/* Thông tin nhanh của sinh viên bên dưới ảnh */}
+              <div className="profile-card-info">
+                <h3>Vũ Minh Doanh</h3>
+                <p>🩺 Sinh viên Y khoa - ĐH Y Dược, ĐHQGHN</p>
+              </div>
             </div>
           </div>
         </div>

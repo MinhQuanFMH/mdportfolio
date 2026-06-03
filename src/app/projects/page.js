@@ -20,7 +20,7 @@ export default function Projects() {
             <a href="#bai3" className="subnav-btn">💬 Bài 3: Prompt AI</a>
             <a href="#bai4" className="subnav-btn">👥 Bài 4: Hợp Tác Nhóm</a>
             <a href="#bai5" className="subnav-btn">🎨 Bài 5: Sáng Tạo AI</a>
-            <a href="#bai6" className="subnav-btn">⚖️ Bài 6: Đạo Đức AI</a>
+            <a href="#bai6" className="subnav-btn">⚖️ Bài 6: Trách nhiệm AI</a>
           </div>
         </div>
       </section>
@@ -32,7 +32,7 @@ export default function Projects() {
             <span className="project-badge">Chương 1</span>
             <span className="project-number">Bài tập thực hành 1.4</span>
           </div>
-          <h3 className="project-title">Thao tác cơ bản với Tệp tin và Thư mục trên Không gian lưu trữ số</h3>
+          <h3 className="project-title">Thao tác cơ bản với tệp tin và thư mục</h3>
           
           <div className="project-grid">
             {/* Cột trái: Mục tiêu và Quá trình */}
@@ -40,7 +40,7 @@ export default function Projects() {
               <div>
                 <h4 className="project-section-title">🎯 1. Mục tiêu bài tập</h4>
                 <p className="project-desc-text">
-                  Xây dựng tư duy quản trị tài nguyên số có hệ thống. Thiết kế một cấu trúc cây thư mục logic, khoa học và áp dụng quy chuẩn đặt tên tệp tin chuyên nghiệp để tối ưu hóa thời gian tìm kiếm dữ liệu học thuật, ngăn ngừa thất lạc tài liệu trong suốt quá trình học tập đại học.
+                  Rèn luyện kỹ năng tạo, đổi tên, sao chép, di chuyển, xóa tệp tin và thư mục một cách thành thạo trên hệ điều hành Windows (có thể điều chỉnh cho macOS/Linux).
                 </p>
               </div>
 
@@ -48,8 +48,8 @@ export default function Projects() {
                 <h4 className="project-section-title">📝 2. Tóm tắt quá trình thực hiện</h4>
                 <ul className="project-steps">
                   <li><strong>Phân tích nhu cầu:</strong> Xác định các loại dữ liệu học tập cá nhân phát sinh trong học kỳ (bài giảng, tài liệu nghiên cứu y khoa, bài tập cá nhân/nhóm).</li>
-                  <li><strong>Thiết lập cấu trúc:</strong> Tổ chức sơ đồ cây thư mục chia thành 3 cấp logic rõ ràng trên đám mây lưu trữ đám mây.</li>
-                  <li><strong>Quy chuẩn hóa:</strong> Áp dụng quy tắc đặt tên tệp tin (Naming Convention) không dấu, phân tách bằng dấu gạch dưới, bao gồm phiên bản (v1.0, v2.0) để quản lý lịch sử chỉnh sửa tài liệu nhóm.</li>
+                  <li><strong>Thiết lập cấu trúc:</strong> Tổ chức thư mục được phân chia chia rõ ràng lưu trữ trên máy tính cá nhân.</li>
+                  <li><strong>Quy chuẩn hóa:</strong> Áp dụng quy tắc đặt tên tệp tin (Naming Convention) không dấu, phân tách bằng dấu gạch dưới, để quản lý lịch sử chỉnh sửa tài liệu.</li>
                 </ul>
               </div>
             </div>
@@ -58,35 +58,33 @@ export default function Projects() {
             <div className="project-content-right">
               <h4 className="project-section-title">📂 3. Minh chứng & Sản phẩm đính kèm</h4>
               
-              {/* Sơ đồ cây thư mục mẫu */}
-              <div>
-                <p className="attachment-title" style={{ fontSize: '0.85rem', marginBottom: '0.5rem' }}>Sơ đồ cây thư mục tối ưu hóa:</p>
-                <pre className="project-code-box">
-{`[📁 o2026_Y_Te_So_FTU]
- ├── 📁 01_Ly_Thuyet_Giao_Trinh
- ├── 📁 02_Bai_Tap_Ca_Nhan
- │    ├── 📁 BT01_Quan_Ly_Thu_Muc
- │    └── 📁 BT03_Ky_Nghe_Prompt
- └── 📁 03_Nghien_Cuu_Nhom
-      ├── 📁 01_Du_Lieu_Lam_Lam_Sang
-      └── 📁 02_Slide_Bao_Cao`}
-                </pre>
-              </div>
-
+              
               <div>
                 <p className="attachment-title" style={{ fontSize: '0.85rem' }}>Quy tắc đặt tên file đã áp dụng:</p>
                 <p className="project-desc-text" style={{ fontSize: '0.85rem', fontStyle: 'italic' }}>
-                  Cú pháp: [MonHoc]_[TenBaiTap]_[HoTen]_[Version] <br />
-                  Ví dụ: <strong>NMCNSo_BT01_QuanLyThuMuc_NguyenVanA_v1.0.pdf</strong>
+                  Cú pháp: [TenBaiTap]_[HoTen]<br />
+                  Ví dụ: <strong>ThucHanh_VuMinhDoanh.pdf</strong>
                 </p>
               </div>
 
-              {/* Box đính kèm ảnh */}
-              <div className="project-attachment-box">
-                <div className="attachment-icon">🖼️</div>
-                <p className="attachment-title">Ảnh chụp giao diện lưu trữ thực tế</p>
-                <p className="attachment-subtitle">[Click để chèn ảnh chụp màn hình Drive của bạn]</p>
-              </div>
+              {/* Thẻ liên kết PDF trực tuyến */}
+              <a 
+                href="/ThucHanh_VuMinhDoanh.pdf" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="pdf-download-card"
+                title="Mở tệp PDF báo cáo trong tab mới"
+              >
+                <div className="pdf-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M9 15h6"/><path d="M9 11h6"/>
+                  </svg>
+                </div>
+                <div className="pdf-info">
+                  <span className="pdf-title">ThucHanh_VuMinhDoanh.pdf</span>
+                  <span className="pdf-size">Xem tệp báo cáo chi tiết về kỹ năng quản lý tệp cơ bản (PDF)</span>
+                </div>
+              </a>
             </div>
           </div>
         </section>
@@ -97,14 +95,14 @@ export default function Projects() {
             <span className="project-badge">Chương 2</span>
             <span className="project-number">Bài tập thực hành 2.4</span>
           </div>
-          <h3 className="project-title">Tìm kiếm nâng cao và Thẩm định nguồn Thông tin học thuật</h3>
+          <h3 className="project-title">Tìm kiếm và đánh giá thông tin học thuật</h3>
           
           <div className="project-grid">
             <div className="project-content-left">
               <div>
                 <h4 className="project-section-title">🎯 1. Mục tiêu bài tập</h4>
                 <p className="project-desc-text">
-                  Hình thành năng lực nghiên cứu khoa học chuyên sâu thông qua kỹ năng khai thác các công cụ tìm kiếm dữ liệu học thuật (Google Scholar, PubMed). Học cách sử dụng toán tử Boolean và áp dụng mô hình tiêu chuẩn để thẩm định, lựa chọn nguồn tài liệu y sinh học tin cậy.
+                  Phát triển kỹ năng tìm kiếm và đánh giá thông tin học thuật từ các nguồn đáng tin cậy ví dụ như Google Scholar, Microsoft Academic, CSDL của thư viện trường và các nguồn mở trên internet.
                 </p>
               </div>
 
@@ -112,21 +110,14 @@ export default function Projects() {
                 <h4 className="project-section-title">📝 2. Tóm tắt quá trình thực hiện</h4>
                 <ul className="project-steps">
                   <li><strong>Xác định đề tài:</strong> Lựa chọn chủ đề "Ứng dụng Trí tuệ nhân tạo trong chẩn đoán hình ảnh y khoa".</li>
-                  <li><strong>Truy vấn nâng cao:</strong> Phối hợp các toán tử tìm kiếm chuyên biệt để lọc bỏ thông tin báo chí phổ thông, giữ lại các báo cáo khoa học chính thống.</li>
-                  <li><strong>Đánh giá tài liệu:</strong> Sử dụng bộ tiêu chí đánh giá nguồn tin để kiểm chứng độ chính xác, uy tín tác giả và tính cập nhật của tài liệu.</li>
+                  <li><strong>Truy vấn nâng cao:</strong> Phối hợp các từ khóa tìm kiếm nâng cao để lọc bỏ thông tin báo chí phổ thông, giữ lại các báo cáo khoa học chính thống.</li>
+                  <li><strong>Đánh giá tài liệu:</strong> Đánh giá độ tin cậy của mỗi nguồn thông tin dựa trên các tiêu chí: tác giả, cơ quan xuất bản, phương pháp nghiên cứu, trích dẫn, tính cập nhật.</li>
                 </ul>
               </div>
             </div>
 
             <div className="project-content-right">
               <h4 className="project-section-title">🔍 3. Minh chứng & Sản phẩm đính kèm</h4>
-              
-              <div>
-                <p className="attachment-title" style={{ fontSize: '0.85rem' }}>Cú pháp toán tử nâng cao đã dùng:</p>
-                <p className="project-desc-text" style={{ fontSize: '0.85rem', fontStyle: 'italic', backgroundColor: '#e0f2fe', padding: '0.5rem', borderRadius: '4px', borderLeft: '3px solid #0284c7' }}>
-                  "artificial intelligence" AND "medical imaging" AND "diagnosis" filetype:pdf site:.edu
-                </p>
-              </div>
 
               {/* Bảng đánh giá nguồn tin học thuật */}
               <div style={{ overflowX: 'auto' }}>
@@ -140,30 +131,43 @@ export default function Projects() {
                   </thead>
                   <tbody>
                     <tr>
-                      <td>Tên bài báo</td>
-                      <td>"AI-based Diagnosis in Radiology: A Review"</td>
+                      <td>Tài liệu tham khảo</td>
+                      <td>Centers for Disease Control and Prevention (CDC) (2026) RSV in infants and young children</td>
                     </tr>
                     <tr>
                       <td>Tác giả & Uy tín</td>
-                      <td>GS. Đỗ Hoàng Long (Đại học Y Dược, uy tín cao)</td>
+                      <td>Centers for Disease Control and Prevention (CDC) (Uy tín cao)</td>
                     </tr>
                     <tr>
                       <td>Tính cập nhật</td>
-                      <td>Xuất bản năm 2025 (Cực kỳ cập nhật trong mảng công nghệ)</td>
+                      <td>Xuất bản năm 2026 (Cực kỳ cập nhật trong mảng y tế)</td>
                     </tr>
                     <tr>
                       <td>Độ chính xác</td>
-                      <td>Dữ liệu nghiên cứu lâm sàng có trích dẫn từ 45 nguồn tin cậy</td>
+                      <td>Dữ liệu nghiên cứu lâm sàng có trích dẫn từ nhiều nguồn tin cậy</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
 
-              <div className="project-attachment-box" style={{ padding: '1rem' }}>
-                <div className="attachment-icon" style={{ fontSize: '1.5rem' }}>🔗</div>
-                <p className="attachment-title">Đường dẫn tới Báo cáo Nghiên cứu gốc (PDF)</p>
-                <p className="attachment-subtitle">[Click để đính kèm link bài viết học thuật của bạn]</p>
-              </div>
+              {/* Thẻ liên kết PDF trực tuyến */}
+              <a 
+                href="/timkiemvadanhgiathongtinhocthuat.pdf" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="pdf-download-card"
+                title="Mở tài liệu Tìm kiếm và đánh giá thông tin học thuật trong tab mới"
+              >
+                <div className="pdf-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M9 15h6"/><path d="M9 11h6"/>
+                  </svg>
+                </div>
+                <div className="pdf-info">
+                  <span className="pdf-title">timkiemvadanhgiathongtinhocthuat.pdf</span>
+                  <span className="pdf-size">Xem tệp báo cáo tìm kiếm & đánh giá (PDF)</span>
+                </div>
+              </a>
             </div>
           </div>
         </section>
@@ -174,21 +178,21 @@ export default function Projects() {
             <span className="project-badge">Chương 3</span>
             <span className="project-number">Bài tập thực hành 3.4</span>
           </div>
-          <h3 className="project-title">Ứng dụng Kỹ nghệ Gợi ý (Prompt Engineering) trong giải quyết Tác vụ học tập</h3>
+          <h3 className="project-title">Viết Prompt hiệu quả cho các tác vụ học tập</h3>
           
           <div className="project-grid">
             <div className="project-content-left">
               <div>
                 <h4 className="project-section-title">🎯 1. Mục tiêu bài tập</h4>
                 <p className="project-desc-text">
-                  Làm chủ tư duy tương tác với AI tạo sinh (LLMs). Học cách chuyển đổi từ các câu hỏi ngắn, mơ hồ sang các câu lệnh có cấu trúc chuyên sâu để AI trở thành trợ lý học tập có tư duy phản biện cao, hỗ trợ đắc lực cho các bài luận cuối khóa.
+                  Phát triển kỹ năng viết prompt hiệu quả để tận dụng tối đa khả năng của các mô hình ngôn ngữ lớn trong học tập.
                 </p>
               </div>
 
               <div>
                 <h4 className="project-section-title">📝 2. Tóm tắt quá trình thực hiện</h4>
                 <ul className="project-steps">
-                  <li><strong>Đặt vấn đề học tập:</strong> Thiết lập một tác vụ thực tế (Ví dụ: Tóm tắt bài báo khoa học y tế phức tạp và trích xuất từ khóa chuyên ngành).</li>
+                  <li><strong>Đặt vấn đề học tập:</strong> Thiết lập một tác vụ thực tế.</li>
                   <li><strong>Thử nghiệm Prompt sơ khởi:</strong> Ghi nhận chất lượng đầu ra khi ra lệnh sơ sài để phân tích hạn chế.</li>
                   <li><strong>Tối ưu hóa cấu trúc:</strong> Soạn thảo Prompt cải tiến áp dụng công thức đầy đủ (Vai trò, Bối cảnh, Nhiệm vụ cụ thể, Ràng buộc định dạng).</li>
                   <li><strong>Đối chiếu kết quả:</strong> So sánh chiều sâu và độ chuẩn xác của hai phản hồi từ AI.</li>
@@ -211,21 +215,34 @@ export default function Projects() {
                   <tbody>
                     <tr>
                       <td style={{ fontSize: '0.8rem', verticalAlign: 'top' }}>
-                        "Hãy tóm tắt bài báo y khoa này cho tôi."
+                        "Hãy giải thích khái niệm phân tâm học trong tâm lý học"
                       </td>
                       <td style={{ fontSize: '0.8rem', verticalAlign: 'top', color: '#0d9488', fontWeight: '500' }}>
-                        "Bạn là một bác sĩ tim mạch giàu kinh nghiệm. Hãy đọc tài liệu này và viết tóm tắt dưới dạng 3 luận điểm lâm sàng chính dành cho bệnh nhân. Yêu cầu tránh dùng biệt ngữ y tế quá phức tạp, mỗi luận điểm có giải thích lý do ngắn gọn."
+                        "Phần lớn những hành vi, cảm xúc và suy nghĩ của chúng ta đều bị chi phối bởi những thế lực ẩn sâu trong tâm trí mà chính chúng ta cũng không nhận thức được — gọi là Vô thức"
                       </td>
                     </tr>
                   </tbody>
                 </table>
               </div>
 
-              <div className="project-attachment-box">
-                <div className="attachment-icon">📝</div>
-                <p className="attachment-title">Xem toàn văn lịch sử chat cùng AI</p>
-                <p className="attachment-subtitle">[Đính kèm link cuộc hội thoại chia sẻ từ ChatGPT/Claude tại đây]</p>
-              </div>
+              {/* Thẻ liên kết PDF trực tuyến */}
+              <a 
+                href="/baocaosudungprompt.pdf" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="pdf-download-card"
+                title="Mở tài liệu Báo cáo sử dụng Prompt hiệu quả trong tab mới"
+              >
+                <div className="pdf-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M9 15h6"/><path d="M9 11h6"/>
+                  </svg>
+                </div>
+                <div className="pdf-info">
+                  <span className="pdf-title">baocaosudungprompt.pdf</span>
+                  <span className="pdf-size">Xem tệp báo cáo kỹ thuật Prompt (PDF)</span>
+                </div>
+              </a>
             </div>
           </div>
         </section>
@@ -236,14 +253,14 @@ export default function Projects() {
             <span className="project-badge">Chương 4</span>
             <span className="project-number">Bài tập thực hành 4.4</span>
           </div>
-          <h3 className="project-title">Sử dụng Công cụ Hợp tác trực tuyến để tối ưu hóa hiệu quả Dự án nhóm</h3>
+          <h3 className="project-title">Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</h3>
           
           <div className="project-grid">
             <div className="project-content-left">
               <div>
                 <h4 className="project-section-title">🎯 1. Mục tiêu bài tập</h4>
                 <p className="project-desc-text">
-                  Phát triển năng lực làm việc nhóm trong môi trường số hóa (Digital Collaboration). Nắm vững kỹ thuật lập bảng phân phối tác vụ trực quan, chia sẻ tài nguyên đồng bộ và kiểm soát tiến độ công việc để hoàn thành dự án nghiên cứu y khoa nhóm đúng hạn.
+                  Thành thạo các công cụ hợp tác trực tuyến và thể hiện năng lực quản lý, điều phối cá nhân trong dự án nhóm.
                 </p>
               </div>
 
@@ -251,8 +268,8 @@ export default function Projects() {
                 <h4 className="project-section-title">📝 2. Tóm tắt quá trình thực hiện</h4>
                 <ul className="project-steps">
                   <li><strong>Phân công nhiệm vụ:</strong> Thiết lập nhóm gồm 5 thành viên để làm tiểu luận. Bản thân đảm nhận vai trò trưởng nhóm điều phối chung và tổng hợp báo cáo.</li>
-                  <li><strong>Ứng dụng công nghệ:</strong> Sử dụng Trello/Notion để tạo bảng Kanban quản lý tác vụ (Cần làm - Đang làm - Đang duyệt - Đã xong).</li>
-                  <li><strong>Hợp tác thời gian thực:</strong> Sử dụng tài liệu dùng chung trên đám mây để các thành viên đồng thời biên tập nội dung, loại bỏ hoàn toàn việc gửi file đính kèm email lỗi thời.</li>
+                  <li><strong>Ứng dụng công nghệ:</strong> Sử dụng Trello để tạo bảng quản lý công việc (Cần làm - Đang làm - Đang duyệt - Đã xong).</li>
+                  <li><strong>Hợp tác thời gian thực:</strong> Sử dụng tài liệu dùng chung trên Google Drive để các thành viên đồng thời biên tập nội dung, loại bỏ hoàn toàn việc gửi file đính kèm email lỗi thời.</li>
                 </ul>
               </div>
             </div>
@@ -263,17 +280,30 @@ export default function Projects() {
               <div>
                 <p className="attachment-title" style={{ fontSize: '0.85rem' }}>Các công cụ đã phối hợp hiệu quả:</p>
                 <ul className="project-steps" style={{ fontSize: '0.85rem', marginTop: '0.3rem' }}>
-                  <li><strong>Quản lý tiến độ:</strong> Bảng Kanban trên Notion.</li>
-                  <li><strong>Giao tiếp đồng bộ:</strong> MS Teams họp thảo luận tuần.</li>
-                  <li><strong>Kho lưu trữ:</strong> Google Drive chia sẻ dữ liệu nghiên cứu y học lâm sàng.</li>
+                  <li><strong>Quản lý tiến độ:</strong> Bảng trên Trello.</li>
+                  <li><strong>Giao tiếp đồng bộ:</strong> Google Meet họp thảo luận nhóm.</li>
+                  <li><strong>Kho lưu trữ:</strong> Google Drive chia sẻ dữ liệu nghiên cứu.</li>
                 </ul>
               </div>
 
-              <div className="project-attachment-box">
-                <div className="attachment-icon">📊</div>
-                <p className="attachment-title">Ảnh chụp Bảng quản lý tiến độ Trello/Notion</p>
-                <p className="attachment-subtitle">[Click để chèn ảnh chụp màn hình phân công công việc của nhóm bạn]</p>
-              </div>
+              {/* Thẻ liên kết PDF trực tuyến */}
+              <a 
+                href="/baocaocongngheso.pdf" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="pdf-download-card"
+                title="Mở tài liệu Báo cáo công nghệ số trong tab mới"
+              >
+                <div className="pdf-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M9 15h6"/><path d="M9 11h6"/>
+                  </svg>
+                </div>
+                <div className="pdf-info">
+                  <span className="pdf-title">baocaocongngheso.pdf</span>
+                  <span className="pdf-size">Xem tệp báo cáo công nghệ số nhóm (PDF)</span>
+                </div>
+              </a>
             </div>
           </div>
         </section>
@@ -284,43 +314,70 @@ export default function Projects() {
             <span className="project-badge">Chương 5</span>
             <span className="project-number">Bài tập thực hành 5.4</span>
           </div>
-          <h3 className="project-title">Đồng sáng tạo nội dung Truyền thông số cùng Generative AI</h3>
+          <h3 className="project-title">Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</h3>
           
           <div className="project-grid">
             <div className="project-content-left">
               <div>
                 <h4 className="project-section-title">🎯 1. Mục tiêu bài tập</h4>
                 <p className="project-desc-text">
-                  Khai thác tiềm năng sáng tạo của Trí tuệ nhân tạo để tăng tốc độ sản xuất nội dung số. Hiểu cách phối hợp giữa khả năng sinh ý tưởng của AI và kỹ năng thẩm mỹ, biên tập cá nhân để tạo ra các ấn phẩm truyền thông y tế cộng đồng độc đáo, chất lượng cao.
+                  Thành thạo việc sử dụng các công cụ AI tạo sinh để hỗ trợ quá trình sáng tạo nội dung số.
                 </p>
               </div>
 
               <div>
                 <h4 className="project-section-title">📝 2. Tóm tắt quá trình thực hiện</h4>
                 <ul className="project-steps">
-                  <li><strong>Lên ý tưởng sản phẩm:</strong> Thiết kế một bộ Poster tuyên truyền về "Tầm quan trọng của việc bảo vệ sức khỏe tâm thần trong môi trường học đường".</li>
-                  <li><strong>Sử dụng AI hỗ trợ:</strong> Dùng ChatGPT lên cấu trúc kịch bản nội dung thông điệp; dùng AI tạo ảnh (Leonardo.ai/DALL-E) để tạo các hình nền mang phong cách nghệ thuật trừu tượng.</li>
+                  <li><strong>Lên ý tưởng sản phẩm:</strong>Ứng dụng trí tuệ nhân tạo AI trong việc học ngoại ngữ.</li>
+                  <li><strong>Sử dụng AI hỗ trợ:</strong> Dùng ChatGPT để xây dựng một bài thuyết trình về việc học tiếng Pháp hiệu quả, các kiến thức bổ ích khi học tiếng Pháp.</li>
                   <li><strong>Biên tập & Hoàn thiện:</strong> Trực tiếp xử lý kỹ thuật, phối màu, chèn chữ và đóng gói thành sản phẩm đồ họa hoàn chỉnh trên Canva để đảm bảo tính thực tiễn và thẩm mỹ cá nhân.</li>
                 </ul>
               </div>
             </div>
 
             <div className="project-content-right">
-              <h4 className="project-section-title">🎨 3. Phòng trưng bày ấn phẩm nghệ thuật số</h4>
+              <h4 className="project-section-title">🎨 3. Minh chứng & Sản phẩm đính kèm</h4>
               
-              <div className="project-attachment-box" style={{ borderStyle: 'solid', borderWidth: '1px', padding: '1rem', background: '#f8fafc' }}>
-                <div style={{ width: '100%', height: '140px', backgroundColor: '#e2e8f0', borderRadius: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#64748b', fontSize: '0.9rem', marginBottom: '0.75rem' }}>
-                  [Khu vực hiển thị Poster truyền thông hoàn thiện]
-                </div>
-                <p className="attachment-title">Ấn phẩm: "Tâm Trí Khỏe - Học Tập Vui"</p>
-                <p className="attachment-subtitle" style={{ fontSize: '0.75rem' }}>Sản phẩm đồng sáng tạo giữa tư duy thiết kế cá nhân và Generative AI</p>
+              {/* Minh chứng tệp trình chiếu */}
+              <div className="project-image-wrapper">
+                <p className="attachment-title" style={{ fontSize: '0.85rem', marginBottom: '0.5rem' }}>Tài liệu thuyết trình hoàn thiện:</p>
+                <a href="/bt05_presentation.jpg" target="_blank" rel="noopener noreferrer" className="evidence-link-wrapper" title="Click để xem ảnh kích thước lớn đầy đủ">
+                  <div className="evidence-image-container">
+                    <img 
+                      src="/bt05_presentation.jpg" 
+                      alt="Bài thuyết trình: Học tiếng Pháp hiệu quả cùng AI" 
+                      className="evidence-image-img"
+                    />
+                    <div className="evidence-image-hover-overlay">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ marginBottom: '6px' }}>
+                        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/>
+                      </svg>
+                      <span>Xem ảnh chi tiết</span>
+                    </div>
+                  </div>
+                </a>
+                <p className="attachment-title" style={{ fontSize: '0.9rem', marginTop: '0.5rem', marginBottom: '0.15rem' }}>Bài thuyết trình: "Học tiếng Pháp hiệu quả cùng AI"</p>
+                <p className="attachment-subtitle" style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>Sản phẩm thiết kế phối hợp hỗ trợ từ Generative AI</p>
               </div>
 
-              <div className="project-attachment-box" style={{ padding: '1rem' }}>
-                <div className="attachment-icon" style={{ fontSize: '1.5rem' }}>🎬</div>
-                <p className="attachment-title">Xem Video Thuyết minh Quá trình thiết kế</p>
-                <p className="attachment-subtitle">[Đính kèm link YouTube / Google Drive thuyết trình của bạn]</p>
-              </div>
+              {/* Thẻ liên kết PDF trực tuyến */}
+              <a 
+                href="/baocaosudungai.pdf" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="pdf-download-card"
+                title="Mở tài liệu Báo cáo sử dụng AI tạo sinh trong tab mới"
+              >
+                <div className="pdf-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M9 15h6"/><path d="M9 11h6"/>
+                  </svg>
+                </div>
+                <div className="pdf-info">
+                  <span className="pdf-title">baocaosudungai.pdf</span>
+                  <span className="pdf-size">Xem tệp báo cáo sử dụng AI tạo sinh (PDF)</span>
+                </div>
+              </a>
             </div>
           </div>
         </section>
@@ -331,47 +388,69 @@ export default function Projects() {
             <span className="project-badge">Chương 6</span>
             <span className="project-number">Bài tập thực hành 6.4</span>
           </div>
-          <h3 className="project-title">Kiến tạo Bộ quy tắc sử dụng AI có Trách nhiệm trong học đường</h3>
+          <h3 className="project-title">Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</h3>
           
           <div className="project-grid">
             <div className="project-content-left">
               <div>
                 <h4 className="project-section-title">🎯 1. Mục tiêu bài tập</h4>
                 <p className="project-desc-text">
-                  Nhận thức rõ nét về đạo đức công nghệ và tính liêm chính học thuật. Xác lập ranh giới rõ ràng giữa việc ứng dụng AI như một trợ lý thông minh (Co-pilot) và hành vi gian lận học tập (lạm dụng AI sao chép nguyên văn), xây dựng ý thức trách nhiệm cho công dân số tương lai.
+                  Phát triển kỹ năng sử dụng AI có trách nhiệm và đạo đức trong học tập và nghiên cứu.
                 </p>
               </div>
 
               <div>
                 <h4 className="project-section-title">📝 2. Tóm tắt quá trình thực hiện</h4>
                 <ul className="project-steps">
-                  <li><strong>Phân tích rủi ro:</strong> Nghiên cứu các vấn đề về lỗi ảo tưởng của AI (Hallucination), vi phạm bản quyền hình ảnh, rò rỉ dữ liệu cá nhân khi đăng tải thông tin riêng tư lên các chatbot.</li>
+                  <li><strong>Phân tích đề tài:</strong> Tìm kiếm tài liệu, lập dàn ý và viết phần mở đầu cho tiểu luận môn 
+học: "Tác động của trí tuệ nhân tạo đến thị trường lao động Việt Nam". </li>
                   <li><strong>Đối chiếu quy định học thuật:</strong> Tra cứu nội quy của trường Đại học về tính chính thực của các sản phẩm nghiên cứu khoa học sinh viên.</li>
-                  <li><strong>Xây dựng Hiến chương:</strong> Tự đúc kết và viết ra bộ nguyên tắc cá nhân gồm 5 quy tắc ứng xử cốt lõi khi sử dụng trí tuệ nhân tạo.</li>
+                  <li><strong>Bộ nguyên tắc cá nhân:</strong>  tôi tự xây dựng bộ "6 Nguyên tắc 3T - 3K" để áp 
+dụng cho bản thân trong suốt quá trình học tập.</li>
                 </ul>
               </div>
             </div>
 
             <div className="project-content-right">
-              <h4 className="project-section-title">⚖️ 3. Tuyên ngôn Đạo đức AI cá nhân</h4>
+              <h4 className="project-section-title">⚖️ 3. Minh chứng & Sản phẩm đính kèm</h4>
               
               <div style={{ backgroundColor: '#fff7ed', borderLeft: '4px solid #ea580c', padding: '1rem', borderRadius: '4px' }}>
                 <p style={{ fontSize: '0.85rem', color: '#c2410c', fontWeight: 'bold', marginBottom: '0.5rem' }}>
                   📜 CAM KẾT VÀNG: "AI hỗ trợ gợi ý - Bộ não quyết định"
                 </p>
                 <p style={{ fontSize: '0.8rem', color: '#9a3412', lineHeight: '1.6', fontStyle: 'italic' }}>
-                  "Tôi cam kết tuyệt đối minh bạch trong việc sử dụng AI. Mọi ý tưởng hay dàn ý do AI gợi ý đều được tôi trực tiếp kiểm chứng chéo số liệu thông qua các tài liệu y học chính thống và biên tập lại bằng giọng văn tư duy độc lập của chính mình."
+                  "Tôi cam kết tuyệt đối minh bạch trong việc sử dụng AI. Mọi ý tưởng hay dàn ý do AI gợi ý đều được tôi trực tiếp kiểm chứng chéo số liệu thông qua các tài liệu chính thống và biên tập lại bằng giọng văn tư duy độc lập của chính mình."
                 </p>
               </div>
 
               <div className="project-code-box" style={{ fontSize: '0.8rem' }}>
-                <p style={{ fontWeight: 'bold', color: '#10b981', marginBottom: '0.5rem' }}>5 Quy Tắc Ứng Xử Của Bản Thân:</p>
-                1. 📢 LUÔN KHAI BÁO trung thực việc dùng AI. <br />
-                2. 🔍 KÌM CHỨNG CHÉO (Fact-checking) mọi số liệu.<br />
-                3. 🛡️ BẢO MẬT DỮ LIỆU cá nhân, không up thông tin nhạy cảm.<br />
-                4. 🎨 TÔN TRỌNG BẢN QUYỀN phong cách nghệ thuật.<br />
-                5. 🧠 PHÁT TRIỂN TƯ DUY GỐC, tuyệt đối không chép nguyên văn.
+                <p style={{ fontWeight: 'bold', color: '#10b981', marginBottom: '0.5rem' }}>6 Nguyên tắc 3T-3K cho bản thân:</p>
+                1. 📢 T - Trung thực tuyệt đối (Minh bạch) <br />
+                2. 🔍 T - Tư duy làm chủ (Con người là trung tâm)<br />
+                3. 🛡️ T - Thẩm định thông tin (Fact-check)<br />
+                4. 🎨 K - Không Copy-Paste mù quáng<br />
+                5. 🧠 K - Không chia sẻ dữ liệu nhạy cảm<br />
+                6. 🔒 K - Không ỷ lại để bảo vệ kỹ năng
               </div>
+
+              {/* Thẻ liên kết PDF trực tuyến */}
+              <a 
+                href="/baocaobaitap.pdf" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="pdf-download-card"
+                title="Mở tài liệu Báo cáo sử dụng AI có trách nhiệm trong tab mới"
+              >
+                <div className="pdf-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M9 15h6"/><path d="M9 11h6"/>
+                  </svg>
+                </div>
+                <div className="pdf-info">
+                  <span className="pdf-title">baocaobaitap.pdf</span>
+                  <span className="pdf-size">Xem tệp báo cáo sử dụng AI có trách nhiệm (PDF)</span>
+                </div>
+              </a>
             </div>
           </div>
         </section>

@@ -38,7 +38,7 @@ export default function Reflection() {
             {/* Kỹ năng 1 */}
             <div className="card">
               <div className="card-icon">🧠</div>
-              <h3>Kỹ nghệ Gợi ý (Prompt Engineering)</h3>
+              <h3>Kỹ thuật gợi ý (Prompt Engineering)</h3>
               <p className="card-desc" style={{ fontSize: '0.85rem' }}>
                 Học cách định hình vai trò, thiết lập bối cảnh rõ ràng và đặt ra các ràng buộc thông minh khi giao tiếp với AI. 
                 Đây không chỉ là kỹ năng gõ câu lệnh mà thực chất là tư duy logic hóa vấn đề để tận dụng tối đa trí tuệ nhân tạo làm trợ lý nghiên cứu đắc lực.
@@ -48,9 +48,9 @@ export default function Reflection() {
             {/* Kỹ năng 2 */}
             <div className="card">
               <div className="card-icon">📁</div>
-              <h3>Tổ chức Tri thức Số (Information Literacy)</h3>
+              <h3>Tổ chức tri thức số (Information Literacy)</h3>
               <p className="card-desc" style={{ fontSize: '0.85rem' }}>
-                Khả năng phân loại và sắp xếp dữ liệu học tập khoa học theo sơ đồ cây 3 cấp và chuẩn hóa quy tắc đặt tên. 
+                Khả năng phân loại và sắp xếp dữ liệu học tập khoa học theo sơ đồ và chuẩn hóa quy tắc đặt tên. 
                 Giúp tôi loại bỏ hoàn toàn sự lộn xộn trong quản lý tài liệu, nâng cao 200% hiệu suất tìm kiếm và truy xuất thông tin học tập.
               </p>
             </div>
@@ -58,7 +58,7 @@ export default function Reflection() {
             {/* Kỹ năng 3 */}
             <div className="card">
               <div className="card-icon">🛡️</div>
-              <h3>Đạo đức AI & Liêm chính Học thuật</h3>
+              <h3>Trách nhiệm khi sử dụng AI & liêm chính học thuật</h3>
               <p className="card-desc" style={{ fontSize: '0.85rem' }}>
                 Xác lập rõ ràng ranh giới đạo đức số. Luôn minh bạch khai báo nguồn lực hỗ trợ từ công nghệ, 
                 luôn thực hiện kiểm chứng chéo (Fact-checking) các dữ liệu do AI kết xuất trước khi áp dụng vào các bài viết học thuật y khoa chuyên sâu.
@@ -106,12 +106,12 @@ export default function Reflection() {
                   Khi làm việc nhóm trực tuyến (Bài 4), các thành viên ban đầu trễ tiến độ do thói quen gửi file qua lại rời rạc.
                   <br />
                   <span style={{ color: '#0d9488', fontWeight: '500', fontSize: '0.85rem' }}>
-                    ✔ Khắc phục: Tôi đã thiết lập bảng Kanban Notion và quy định họp MS Teams định kỳ để theo dõi chặt chẽ.
+                    ✔ Khắc phục: Tôi đã thiết lập bảng Kanban Trello và quy định họp Google Meet định kỳ để theo dõi chặt chẽ.
                   </span>
                 </li>
                 <li>
                   <strong>Thách thức về lỗi ảo tưởng của AI (Hallucination):</strong>
-                  Khi thực hiện kỹ nghệ Prompt (Bài 3), AI đôi khi tự sáng tạo ra các nghiên cứu y khoa không có thật.
+                  Khi thực hiện kỹ thuật Prompt (Bài 3), AI đôi khi tự sáng tạo ra các nghiên cứu y khoa không có thật.
                   <br />
                   <span style={{ color: '#0d9488', fontWeight: '500', fontSize: '0.85rem' }}>
                     ✔ Khắc phục: Tôi đã áp dụng nguyên tắc kiểm chứng chéo, đối chiếu mọi thuật ngữ y học với cơ sở dữ liệu PubMed chính thống.
@@ -119,7 +119,7 @@ export default function Reflection() {
                 </li>
                 <li>
                   <strong>Thách thức về quản lý thời gian học tập:</strong>
-                  Phải vừa hoàn thành bài tập thực hành số vừa đảm bảo tiến độ các môn học chuyên ngành y khoa nặng nề.
+                  Phải vừa hoàn thành bài tập thực hành số vừa đảm bảo tiến độ các môn học chuyên ngành y khoa.
                   <br />
                   <span style={{ color: '#0d9488', fontWeight: '500', fontSize: '0.85rem' }}>
                     ✔ Khắc phục: Tôi đã phân chia thời gian biểu chi tiết, áp dụng phương pháp quả cà chua Pomodoro để tập trung làm bài tập số.
